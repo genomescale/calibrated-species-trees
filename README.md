@@ -1,9 +1,20 @@
 ---
 author: Huw A. Ogilvie
-level: Intermediate
 title: Calibrated Species Trees
 subtitle: Estimating species divergence times using StarBEAST2
-beastversion: 2.4.4
+beastversion_tutorial: 2.4.4
+workflow: Basic workflow
+status: current
+keywords:
+- multispecies coalescent
+- calibration
+- molecular clock
+- relaxed clock
+packages:
+- StarBEAST2
+domains:
+- macroevolution
+- population genetics
 ---
 
 
